@@ -1,0 +1,60 @@
+deepseek:
+  api_key: "sk-your-api-key-here"  # 或设置环境变量 DEEPSEEK_API_KEY
+  model: "deepseek-chat"
+  base_url: "https://api.deepseek.com/v1"
+
+research_interests:
+  field: "表面物理与凝聚态物理"
+  techniques:
+    - "脉冲激光沉积 (PLD)"
+    - "单晶薄膜生长"
+    - "氧离子/氢离子调控"
+    - "离子液体栅压"
+  phenomena:
+    - "磁性/自旋电子学"
+    - "超导"
+    - "金属-绝缘体相变"
+    - "强关联电子体系"
+    - "拓扑量子材料"
+
+journals:
+  - name: "Nature"
+    issn: "0028-0836"
+    enabled: true
+  - name: "Nature Physics"
+    issn: "1745-2473"
+    enabled: true
+  - name: "Nature Materials"
+    issn: "1476-1122"
+    enabled: true
+  - name: "Nature Nanotechnology"
+    issn: "1748-3387"
+    enabled: true
+  - name: "Nature Communications"
+    issn: "2041-1723"
+    enabled: true
+  - name: "Advanced Materials"
+    issn: "0935-9648"
+    enabled: true
+  - name: "Advanced Functional Materials"
+    issn: "1616-301X"
+    enabled: true
+  - name: "Science"
+    issn: "0036-8075"
+    enabled: true
+  - name: "Physical Review Letters"
+    issn: "0031-9007"
+    enabled: true
+  - name: "Physical Review B"
+    issn: "2469-9950"
+    enabled: true
+  - name: "Nano Letters"
+    issn: "1530-6984"
+    enabled: true
+  - name: "ACS Nano"
+    issn: "1936-0851"
+    enabled: true
+
+fetch:
+  lookback_days: 14
+  max_papers_per_journal: 50
